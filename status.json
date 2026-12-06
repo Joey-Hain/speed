@@ -1,0 +1,328 @@
+{
+ "fatal": null,
+ "feeds": {
+  "buses": {
+   "fixes": 3348,
+   "fixes_on_line": 2930,
+   "fixes_shared_position": 13,
+   "lines_seen": 40,
+   "off_line": 418,
+   "polls_ok": 50,
+   "raw_samples": [
+    "id: \"43264_252870005_2508_144\" vehicle { trip { trip_id: \"2375191\" start_time: \"02:30:00\" start_date: \"20261207\" schedule_relationship: SCHEDULED route_id: \"2508_144\" } position { latitude: -33.795486 longitude: 151.275 bearing: 107.0 speed: 12.7 } timestamp: 1796572909 congestion_level: UNKNOWN_CONGESTION_LEVEL vehicle { id: \"43264_252870005_2508_144\" label: \"9257\" license_plate: \"MO9257\" } occupancy_status: MANY_SEATS_AVAILABLE }",
+    "id: \"43264_252870518_2508_199\" vehicle { trip { trip_id: \"2377437\" start_time: \"02:36:00\" start_date: \"20261207\" schedule_relationship: SCHEDULED route_id: \"2508_199\" } position { latitude: -33.665253 longitude: 151.31694 bearing: 160.0 speed: 0.0 } timestamp: 1796572910 congestion_level: UNKNOWN_CONGESTION_LEVEL vehicle { id: \"43264_252870518_2508_199\" label: \"2356\" license_plate: \"2356ST\" } occupancy_status: MANY_SEATS_AVAILABLE }",
+    "id: \"43264_252868313_2508_BN1\" vehicle { trip { trip_id: \"2088242\" start_time: \"02:43:00\" start_date: \"20261207\" schedule_relationship: SCHEDULED route_id: \"2508_BN1\" } position { latitude: -33.78555 longitude: 151.26703 bearing: 193.0 speed: 13.8 } timestamp: 1796572907 congestion_level: RUNNING_SMOOTHLY vehicle { id: \"43264_252868313_2508_BN1\" label: \"2862\" license_plate: \"2862ST\" } occupancy_status: MANY_SEATS_AVAILABLE }"
+   ],
+   "reported_kmh": {
+    "distinct": 217,
+    "max": 92.9,
+    "n": 2832,
+    "p10": 0.0,
+    "p50": 35.6,
+    "p90": 58.7,
+    "zero_share": 0.191
+   },
+   "samples_estimated": 6,
+   "samples_reported": 2689,
+   "shared_position_share": 0.004,
+   "speed_mode": "auto",
+   "speed_nonzero": 2326,
+   "static_source": "/v1/gtfs/schedule/buses",
+   "still_with_speed_field": 98,
+   "track_circuit_share": 0.0,
+   "vehicles_with_real_speed": 119,
+   "with_speed": 2929
+  },
+  "ferries-mff": {
+   "fixes": 150,
+   "fixes_on_line": 150,
+   "lines_seen": 1,
+   "polls_ok": 50,
+   "raw_samples": [
+    "id: \"1004\" vehicle { trip { trip_id: \"MFF.VJ1095\" start_time: \"17:40:00\" start_date: \"20260701\" schedule_relationship: SCHEDULED route_id: \"MFF\" } position { latitude: -33.829357 longitude: 151.27394 bearing: 36.0 speed: 22.0 } current_stop_sequence: 2 current_status: IN_TRANSIT_TO timestamp: 1782892502 congestion_level: RUNNING_SMOOTHLY stop_id: \"209525\" vehicle { id: \"1004\" label: \"Ocean Flyer\" } occupancy_status: NO_DATA_AVAILABLE }",
+    "id: \"1005\" vehicle { trip { trip_id: \"MFF.VJ1053\" start_time: \"17:50:00\" start_date: \"20260701\" schedule_relationship: SCHEDULED route_id: \"MFF\" } position { latitude: -33.814835 longitude: 151.27718 bearing: 190.0 speed: 22.0 } current_stop_sequence: 2 current_status: IN_TRANSIT_TO timestamp: 1782892501 congestion_level: RUNNING_SMOOTHLY stop_id: \"2000235\" vehicle { id: \"1005\" label: \"Ocean Surfer\" } occupancy_status: NO_DATA_AVAILABLE }",
+    "id: \"1003\" vehicle { trip { trip_id: \"MFF.VJ1096\" start_time: \"18:00:00\" start_date: \"20260701\" schedule_relationship: SCHEDULED route_id: \"MFF\" } position { latitude: -33.8598 longitude: 151.2101 bearing: 196.0 speed: 8.0 } current_stop_sequence: 1 current_status: INCOMING_AT timestamp: 1782892267 congestion_level: RUNNING_SMOOTHLY stop_id: \"2000235\" vehicle { id: \"1003\" label: \"Ocean Tracker\" } occupancy_status: NO_DATA_AVAILABLE }"
+   ],
+   "reported_kmh": {
+    "distinct": 2,
+    "max": 79.2,
+    "n": 3,
+    "p10": 28.8,
+    "p50": 79.2,
+    "p90": 79.2,
+    "zero_share": 0.0
+   },
+   "samples_reported": 3,
+   "shared_position_share": 0.0,
+   "speed_mode": "auto",
+   "speed_nonzero": 150,
+   "static_source": "/v1/gtfs/schedule/ferries/MFF",
+   "track_circuit_share": 0.0,
+   "vehicles_with_real_speed": 3,
+   "with_speed": 150
+  },
+  "ferries-sydneyferries": {
+   "lines_seen": 0,
+   "polls_ok": 50,
+   "speed_mode": "auto",
+   "static_source": "/v1/gtfs/schedule/ferries/sydneyferries",
+   "vehicles_with_real_speed": 0
+  },
+  "lightrail-cbdandsoutheast": {
+   "lines_seen": 0,
+   "polls_ok": 100,
+   "speed_mode": "auto",
+   "static_source": "/v1/gtfs/schedule/lightrail/cbdandsoutheast",
+   "vehicles_with_real_speed": 0
+  },
+  "lightrail-innerwest": {
+   "lines_seen": 0,
+   "polls_ok": 200,
+   "speed_mode": "auto",
+   "static_source": "/v1/gtfs/schedule/lightrail/innerwest",
+   "vehicles_with_real_speed": 0
+  },
+  "lightrail-newcastle": {
+   "errors": [
+    "/v1/gtfs/vehiclepos/lightrail/newcastle: HTTP 429 {     \"ErrorDetails\":{         \"TransactionId\":\"000001a2494f3b40-2e7e00\",        \"ErrorDateTime\":\"2026-12-07T03:25:28.554+11:00\",        \"Message\":\"Your API quota or rate limit has been exceeded. If y"
+   ],
+   "lines_seen": 0,
+   "polls_failed": 1,
+   "polls_ok": 99,
+   "speed_mode": "estimated",
+   "static_source": "/v1/gtfs/schedule/lightrail/newcastle"
+  },
+  "lightrail-parramatta": {
+   "lines_seen": 0,
+   "polls_ok": 100,
+   "speed_mode": "auto",
+   "static_source": "/v1/gtfs/schedule/lightrail/parramatta",
+   "vehicles_with_real_speed": 0
+  },
+  "metro": {
+   "lines_seen": 0,
+   "polls_ok": 200,
+   "speed_mode": "auto",
+   "static_source": "/v2/gtfs/schedule/metro",
+   "vehicles_with_real_speed": 0
+  },
+  "nswtrains": {
+   "direction_unknown": 121,
+   "fixes": 596,
+   "fixes_on_line": 475,
+   "lines_seen": 3,
+   "polls_ok": 100,
+   "raw_samples": [
+    "id: \"20261207_030138_1\" vehicle { trip { trip_id: \"NT34.957.061226.130.X.7.92973302\" start_time: \"19:30:00\" start_date: \"20261206\" schedule_relationship: SCHEDULED route_id: \"4T.T.NT34\" } position { latitude: -31.653187 longitude: 152.70488 bearing: 191.4 speed: 0.0 } current_stop_sequence: 34 current_status: IN_TRANSIT_TO timestamp: 1796572857 congestion_level: UNKNOWN_CONGESTION_LEVEL stop_id: \"243927\" vehicle { id: \"XP2009\" label: \"07:30pm (034)  Casino - Sydney\" license_plate: \"\" } }",
+    "id: \"20261207_030138_3\" vehicle { trip { trip_id: \"ST22.061226.64.X.7.1950\" start_time: \"19:50:00\" start_date: \"20261206\" schedule_relationship: SCHEDULED route_id: \"4T.T.ST22\" } position { latitude: -34.568333 longitude: 148.44884 bearing: 128.7 speed: 0.0 } current_stop_sequence: 45 current_status: IN_TRANSIT_TO timestamp: 1796572875 congestion_level: UNKNOWN_CONGESTION_LEVEL stop_id: \"25875\" vehicle { id: \"XP2017\" label: \"07:50pm (622)  Melbourne - Sydney\" license_plate: \"\" } }",
+    "id: \"20261207_030210_3\" vehicle { trip { trip_id: \"ST21.061226.64.X.7.2042\" start_time: \"20:42:00\" start_date: \"20261206\" schedule_relationship: SCHEDULED route_id: \"4T.T.ST21\" } position { latitude: -35.11993 longitude: 147.36519 bearing: 275.7 speed: 0.0 } current_stop_sequence: 40 current_status: IN_TRANSIT_TO timestamp: 1796572908 congestion_level: UNKNOWN_CONGESTION_LEVEL stop_id: \"2650135\" vehicle { id: \"XP2011\" label: \"08:42pm (621)  Sydney - Melbourne\" license_plate: \"\" } }"
+   ],
+   "reported_kmh": {
+    "distinct": 1,
+    "max": 0.0,
+    "n": 302,
+    "p10": 0.0,
+    "p50": 0.0,
+    "p90": 0.0,
+    "zero_share": 1.0
+   },
+   "samples_estimated": 312,
+   "shared_position_share": 0.0,
+   "speed_mode": "auto",
+   "static_source": "/v1/gtfs/schedule/nswtrains",
+   "track_circuit_share": 0.0,
+   "trips_all_stations": 5,
+   "vehicles_with_real_speed": 0,
+   "with_speed": 475
+  },
+  "regionbuses-centralwestandorana": {
+   "lines_seen": 0,
+   "polls_ok": 25,
+   "speed_mode": "auto",
+   "static_source": "/v1/gtfs/schedule/regionbuses/centralwestandorana",
+   "vehicles_with_real_speed": 0
+  },
+  "regionbuses-centralwestandorana2": {
+   "lines_seen": 0,
+   "polls_ok": 25,
+   "speed_mode": "auto",
+   "static_notes": [
+    "/v1/gtfs/schedule/regionbuses/centralwestandorana2: /v1/gtfs/schedule/regionbuses/centralwestandorana2: HTTP 429 {     \"ErrorDetails\":{         \"TransactionId\":\"000001a2494f3b40-2d22c8\",        \"ErrorDateTime\":\"2026-12-07T03:02:01.496+11:00\",        \"Message\":\"Your API quota or rate limit has been exceeded. If y"
+   ],
+   "static_source": "/v1/gtfs/schedule/regionbuses/centralwestandorana2",
+   "vehicles_with_real_speed": 0
+  },
+  "regionbuses-farwest": {
+   "errors": [
+    "/v1/gtfs/vehiclepos/regionbuses/farwest: HTTP 429 {     \"ErrorDetails\":{         \"TransactionId\":\"000001a2494f3b40-2d22fb\",        \"ErrorDateTime\":\"2026-12-07T03:02:02.247+11:00\",        \"Message\":\"Your API quota or rate limit has been exceeded. If y"
+   ],
+   "lines_seen": 0,
+   "polls_failed": 1,
+   "polls_ok": 24,
+   "speed_mode": "auto",
+   "static_source": "/v1/gtfs/schedule/regionbuses/farwest",
+   "vehicles_with_real_speed": 0
+  },
+  "regionbuses-newcastlehunter": {
+   "lines_seen": 0,
+   "polls_ok": 25,
+   "speed_mode": "auto",
+   "static_source": "/v1/gtfs/schedule/regionbuses/newcastlehunter",
+   "vehicles_with_real_speed": 0
+  },
+  "regionbuses-newenglandnorthwest": {
+   "lines_seen": 0,
+   "polls_ok": 25,
+   "speed_mode": "auto",
+   "static_source": "/v1/gtfs/schedule/regionbuses/newenglandnorthwest",
+   "vehicles_with_real_speed": 0
+  },
+  "regionbuses-northcoast": {
+   "lines_seen": 0,
+   "polls_ok": 25,
+   "speed_mode": "auto",
+   "static_notes": [
+    "/v1/gtfs/schedule/regionbuses/northcoast: /v1/gtfs/schedule/regionbuses/northcoast: HTTP 429 {     \"ErrorDetails\":{         \"TransactionId\":\"000001a2494f3b40-2d235b\",        \"ErrorDateTime\":\"2026-12-07T03:02:03.418+11:00\",        \"Message\":\"Your API quota or rate limit has been exceeded. If y"
+   ],
+   "static_source": "/v1/gtfs/schedule/regionbuses/northcoast",
+   "vehicles_with_real_speed": 0
+  },
+  "regionbuses-northcoast2": {
+   "lines_seen": 0,
+   "polls_ok": 25,
+   "speed_mode": "auto",
+   "static_source": "/v1/gtfs/schedule/regionbuses/northcoast2",
+   "vehicles_with_real_speed": 0
+  },
+  "regionbuses-riverinamurray": {
+   "errors": [
+    "/v1/gtfs/vehiclepos/regionbuses/riverinamurray: HTTP 429 {     \"ErrorDetails\":{         \"TransactionId\":\"000001a2494f3b40-2d23ba\",        \"ErrorDateTime\":\"2026-12-07T03:02:04.168+11:00\",        \"Message\":\"Your API quota or rate limit has been exceeded. If y"
+   ],
+   "lines_seen": 0,
+   "polls_failed": 1,
+   "polls_ok": 24,
+   "speed_mode": "auto",
+   "static_source": "/v1/gtfs/schedule/regionbuses/riverinamurray",
+   "vehicles_with_real_speed": 0
+  },
+  "regionbuses-riverinamurray2": {
+   "lines_seen": 0,
+   "polls_ok": 25,
+   "speed_mode": "auto",
+   "static_source": "/v1/gtfs/schedule/regionbuses/riverinamurray2",
+   "vehicles_with_real_speed": 0
+  },
+  "regionbuses-southeasttablelands": {
+   "errors": [
+    "/v1/gtfs/vehiclepos/regionbuses/southeasttablelands: HTTP 429 {     \"ErrorDetails\":{         \"TransactionId\":\"000001a2494f3b40-2d23e5\",        \"ErrorDateTime\":\"2026-12-07T03:02:04.668+11:00\",        \"Message\":\"Your API quota or rate limit has been exceeded. If y"
+   ],
+   "lines_seen": 0,
+   "polls_failed": 1,
+   "polls_ok": 24,
+   "speed_mode": "auto",
+   "static_source": "/v1/gtfs/schedule/regionbuses/southeasttablelands",
+   "vehicles_with_real_speed": 0
+  },
+  "regionbuses-southeasttablelands2": {
+   "lines_seen": 0,
+   "polls_ok": 25,
+   "speed_mode": "auto",
+   "static_source": "/v1/gtfs/schedule/regionbuses/southeasttablelands2",
+   "vehicles_with_real_speed": 0
+  },
+  "regionbuses-sydneysurrounds": {
+   "lines_seen": 0,
+   "polls_ok": 25,
+   "speed_mode": "auto",
+   "static_source": "/v1/gtfs/schedule/regionbuses/sydneysurrounds",
+   "vehicles_with_real_speed": 0
+  },
+  "sydneytrains": {
+   "direction_unknown": 1885,
+   "fixes": 24240,
+   "fixes_metronet": 396,
+   "fixes_on_line": 3032,
+   "fixes_shared_position": 612,
+   "fixes_stale": 9029,
+   "fixes_track_circuit": 2525,
+   "lines_seen": 13,
+   "non_timetabled": 2270,
+   "non_timetabled_examples": [
+    {
+     "id": "WOLL-440-435",
+     "label": "",
+     "route": "",
+     "sched": 2,
+     "start": "",
+     "trip": "NonTimetabled.S896"
+    },
+    {
+     "id": "WL49 Loc",
+     "label": "",
+     "route": "",
+     "sched": 2,
+     "start": "",
+     "trip": "NonTimetabled.P651"
+    },
+    {
+     "id": "WLUS2CT Loc",
+     "label": "",
+     "route": "",
+     "sched": 2,
+     "start": "",
+     "trip": "NonTimetabled.P452"
+    },
+    {
+     "id": "WL24 Loc",
+     "label": "",
+     "route": "",
+     "sched": 2,
+     "start": "",
+     "trip": "NonTimetabled.P661"
+    },
+    {
+     "id": "PH38.9 Loc",
+     "label": "",
+     "route": "",
+     "sched": 2,
+     "start": "",
+     "trip": "NonTimetabled.LS13"
+    },
+    {
+     "id": "WL26 Loc",
+     "label": "",
+     "route": "",
+     "sched": 2,
+     "start": "",
+     "trip": "NonTimetabled.P460"
+    }
+   ],
+   "off_line": 6,
+   "polls_ok": 200,
+   "raw_samples": [
+    "id: \"52\" vehicle { trip { trip_id: \"C305.959.152.4.H.8.92901891\" schedule_relationship: SCHEDULED route_id: \"SCO_1a\" } position { latitude: -33.934265 longitude: 151.14847 } timestamp: 1796572912 congestion_level: UNKNOWN_CONGESTION_LEVEL stop_id: \"Sydenham.SM805BER\" vehicle { id: \"3155.7041.4636.6429.6641.4506.1931.7242\" label: \"03:04 Wollongong Station to Wollongong Station \" } }",
+    "id: \"96\" vehicle { trip { trip_id: \"W706.959.152.4.D.6.92904281\" schedule_relationship: SCHEDULED route_id: \"BMT_2\" } position { latitude: -33.7117 longitude: 150.31108 } timestamp: 1796572905 congestion_level: UNKNOWN_CONGESTION_LEVEL stop_id: \"Mountains.Katoomba 1 Loc\" vehicle { id: \"4084.9224.3838.9541.5159.1405\" label: \"02:22 Mount Victoria Station to Central Station \" } occupancy_status: MANY_SEATS_AVAILABLE }",
+    "id: \"106\" vehicle { trip { trip_id: \"C804.959.152.4.D.8.92904920\" schedule_relationship: SCHEDULED route_id: \"SCO_2a\" } position { latitude: -34.507896 longitude: 150.78275 } timestamp: 1796572915 congestion_level: UNKNOWN_CONGESTION_LEVEL stop_id: \"Wollongong.DO41.2 Loc\" vehicle { id: \"5797.2726.4799.5226.8326.7973.8641.5665\" label: \"02:39 Kiama Station to Central Station \" } }"
+   ],
+   "rejected_fast": 13,
+   "samples_beacon": 20,
+   "samples_estimated": 386,
+   "shared_position_share": 0.202,
+   "skipped_duplicate_regional": 7951,
+   "skipped_gps_duplicate": 67,
+   "speed_mode": "estimated",
+   "static_source": "/v1/gtfs/schedule/sydneytrains",
+   "track_circuit_share": 0.833,
+   "trips_all_stations": 49,
+   "unmatched": 2270
+  }
+ },
+ "finished": "2026-12-06T16:52:37Z",
+ "migrations": [],
+ "minutes": 50.0,
+ "removed_lines": [],
+ "requests": 1458,
+ "samples": 4978,
+ "started": "2026-12-06T16:01:52Z",
+ "stopped": false
+}
