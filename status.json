@@ -1,0 +1,341 @@
+{
+ "fatal": null,
+ "feeds": {
+  "buses": {
+   "fixes": 3726,
+   "fixes_on_line": 3183,
+   "fixes_shared_position": 14,
+   "lines_seen": 37,
+   "off_line": 426,
+   "polls_ok": 50,
+   "raw_samples": [
+    "id: \"43333_647764726860_2510_N11\" vehicle { trip { trip_id: \"2775731\" start_time: \"01:30:00\" start_date: \"20261227\" schedule_relationship: SCHEDULED route_id: \"2510_N11\" } position { latitude: -33.94417 longitude: 151.14043 bearing: 278.0 speed: 10.4 } timestamp: 1798296596 congestion_level: UNKNOWN_CONGESTION_LEVEL vehicle { id: \"43333_647764726860_2510_N11\" label: \"6685\" license_plate: \"MO6685\" } occupancy_status: MANY_SEATS_AVAILABLE }",
+    "id: \"43264_252868319_2508_BN1\" vehicle { trip { trip_id: \"2087714\" start_time: \"01:41:00\" start_date: \"20261227\" schedule_relationship: SCHEDULED route_id: \"2508_BN1\" } position { latitude: -33.865124 longitude: 151.2051 bearing: 265.0 speed: 0.0 } timestamp: 1798296598 congestion_level: RUNNING_SMOOTHLY vehicle { id: \"43264_252868319_2508_BN1\" label: \"2853\" license_plate: \"2853ST\" } occupancy_status: MANY_SEATS_AVAILABLE }",
+    "id: \"43268_301110180742_2507_52\" vehicle { trip { trip_id: \"2798797\" start_time: \"01:30:00\" start_date: \"20261227\" schedule_relationship: SCHEDULED route_id: \"2507_52\" } position { latitude: -33.823196 longitude: 151.12256 bearing: 305.0 speed: 0.0 } timestamp: 1798296596 congestion_level: RUNNING_SMOOTHLY vehicle { id: \"43268_301110180742_2507_52\" label: \"3110\" license_plate: \"3110ST\" } occupancy_status: MANY_SEATS_AVAILABLE }"
+   ],
+   "reported_kmh": {
+    "distinct": 233,
+    "max": 90.0,
+    "n": 3059,
+    "p10": 0.0,
+    "p50": 35.6,
+    "p90": 58.7,
+    "zero_share": 0.203
+   },
+   "samples_estimated": 8,
+   "samples_reported": 2898,
+   "shared_position_share": 0.004,
+   "speed_mode": "auto",
+   "speed_nonzero": 2499,
+   "static_source": "/v1/gtfs/schedule/buses",
+   "still_with_speed_field": 118,
+   "track_circuit_share": 0.0,
+   "unmatched": 117,
+   "unmatched_examples": [
+    "700077_1HU"
+   ],
+   "vehicles_with_real_speed": 135,
+   "with_speed": 3183
+  },
+  "ferries-mff": {
+   "fixes": 150,
+   "lines_seen": 0,
+   "polls_ok": 50,
+   "speed_mode": "auto",
+   "static_source": "/v1/gtfs/schedule/ferries/MFF",
+   "unmatched": 150,
+   "unmatched_examples": [
+    "MFF"
+   ],
+   "vehicles_with_real_speed": 0
+  },
+  "ferries-sydneyferries": {
+   "lines_seen": 0,
+   "polls_ok": 50,
+   "speed_mode": "auto",
+   "static_source": "/v1/gtfs/schedule/ferries/sydneyferries",
+   "vehicles_with_real_speed": 0
+  },
+  "lightrail-cbdandsoutheast": {
+   "lines_seen": 0,
+   "polls_ok": 100,
+   "speed_mode": "auto",
+   "static_source": "/v1/gtfs/schedule/lightrail/cbdandsoutheast",
+   "vehicles_with_real_speed": 0
+  },
+  "lightrail-innerwest": {
+   "lines_seen": 0,
+   "polls_ok": 200,
+   "speed_mode": "auto",
+   "static_source": "/v1/gtfs/schedule/lightrail/innerwest",
+   "vehicles_with_real_speed": 0
+  },
+  "lightrail-newcastle": {
+   "lines_seen": 0,
+   "polls_ok": 100,
+   "speed_mode": "estimated",
+   "static_source": "/v1/gtfs/schedule/lightrail/newcastle"
+  },
+  "lightrail-parramatta": {
+   "fixes": 1,
+   "fixes_on_line": 1,
+   "lines_seen": 1,
+   "polls_ok": 100,
+   "raw_samples": [
+    "id: \"0/2026-12-26T14:49:44Z/2170\" vehicle { trip { trip_id: \"42522-60251:1000\" start_time: \"25:36:30\" start_date: \"20261226\" schedule_relationship: SCHEDULED route_id: \"ISD-17-6720_L4\" direction_id: 1 } position { latitude: -33.81533 longitude: 151.00415 bearing: 104.55 speed: 4.0 } current_stop_sequence: 8 current_status: IN_TRANSIT_TO timestamp: 1798296584 congestion_level: UNKNOWN_CONGESTION_LEVEL stop_id: \"2150137\" vehicle { id: \"2170\" label: \"2170\" } occupancy_status: MANY_SEATS_AVAILABLE }"
+   ],
+   "reported_kmh": {
+    "distinct": 1,
+    "max": 14.4,
+    "n": 1,
+    "p10": 14.4,
+    "p50": 14.4,
+    "p90": 14.4,
+    "zero_share": 0.0
+   },
+   "samples_reported": 1,
+   "shared_position_share": 0.0,
+   "speed_mode": "auto",
+   "speed_nonzero": 1,
+   "static_source": "/v1/gtfs/schedule/lightrail/parramatta",
+   "track_circuit_share": 0.0,
+   "vehicles_with_real_speed": 1,
+   "with_speed": 1
+  },
+  "metro": {
+   "fixes": 779,
+   "fixes_on_line": 524,
+   "fixes_shared_position": 204,
+   "fixes_stale": 255,
+   "lines_seen": 1,
+   "polls_ok": 200,
+   "raw_samples": [
+    "id: \"0/2026-12-26T14:49:43Z/RS044\" vehicle { trip { trip_id: \"0291-002-153-017:1000\" start_time: \"24:41:00\" start_date: \"20261226\" schedule_relationship: SCHEDULED route_id: \"SMNW_M1\" direction_id: 0 } position { latitude: -33.729473 longitude: 150.97925 bearing: 260.51 speed: 28.0 } current_stop_sequence: 26 current_status: IN_TRANSIT_TO timestamp: 1798296583 congestion_level: CONGESTION stop_id: \"2154265\" vehicle { id: \"RS044\" label: \"RS044\" license_plate: \"RS044\" } occupancy_status: FEW_SEATS_AVAILABLE }",
+    "id: \"2/2026-12-26T14:49:45Z/RS041\" vehicle { trip { trip_id: \"0291-002-106-016:1000\" start_time: \"24:45:10\" start_date: \"20261226\" schedule_relationship: SCHEDULED route_id: \"SMNW_M1\" direction_id: 1 } position { latitude: -33.91082 longitude: 151.13136 bearing: 241.57 speed: 2.0 } current_stop_sequence: 23 current_status: IN_TRANSIT_TO timestamp: 1798296585 congestion_level: CONGESTION stop_id: \"220362\" vehicle { id: \"RS041\" label: \"RS041\" license_plate: \"RS041\" } occupancy_status: MANY_SEATS_AVAILABLE }",
+    "id: \"3/2026-12-26T14:49:45Z/RS008\" vehicle { trip { trip_id: \"0291-002-152-017:1000\" start_time: \"24:31:00\" start_date: \"20261226\" schedule_relationship: SCHEDULED route_id: \"SMNW_M1\" direction_id: 0 } position { latitude: -33.691216 longitude: 150.92363 bearing: 325.13 speed: 9.0 } current_stop_sequence: 30 current_status: IN_TRANSIT_TO timestamp: 1798296585 congestion_level: CONGESTION stop_id: \"2155268\" vehicle { id: \"RS008\" label: \"RS008\" license_plate: \"RS008\" } occupancy_status: MANY_SEATS_AVAILABLE }"
+   ],
+   "reported_kmh": {
+    "distinct": 29,
+    "max": 100.8,
+    "n": 321,
+    "p10": 0.0,
+    "p50": 54.0,
+    "p90": 100.8,
+    "zero_share": 0.215
+   },
+   "samples_reported": 319,
+   "shared_position_share": 0.389,
+   "speed_mode": "auto",
+   "speed_nonzero": 288,
+   "static_source": "/v2/gtfs/schedule/metro",
+   "still_but_speed_over_5": 4,
+   "still_with_speed_field": 45,
+   "track_circuit_share": 0.0,
+   "vehicles_with_real_speed": 6,
+   "with_speed": 524
+  },
+  "nswtrains": {
+   "direction_unknown": 8,
+   "fixes": 347,
+   "fixes_on_line": 337,
+   "lines_seen": 2,
+   "off_line": 2,
+   "polls_ok": 100,
+   "raw_samples": [
+    "id: \"20261227_015001_1\" vehicle { trip { trip_id: \"NT31.1671.261226.130.X.7.92953975\" start_time: \"14:44:00\" start_date: \"20261226\" schedule_relationship: REPLACEMENT route_id: \"4T.T.NT31\" } position { latitude: -29.683977 longitude: 152.92522 bearing: 305.9 speed: 0.0 } current_stop_sequence: 62 current_status: IN_TRANSIT_TO timestamp: 1798296587 congestion_level: UNKNOWN_CONGESTION_LEVEL stop_id: \"2460143\" vehicle { id: \"XP2015\" label: \"02:44pm (031)  Sydney - Brisbane\" license_plate: \"\" } }",
+    "id: \"20261227_015001_2\" vehicle { trip { trip_id: \"SN81.211226.97.N.2.0054\" start_time: \"00:54:00\" start_date: \"20261227\" schedule_relationship: SCHEDULED route_id: \"4T.T.SHL\" } position { latitude: -34.374718 longitude: 150.54105 bearing: 224.2 speed: 0.0 } current_stop_sequence: 10 current_status: IN_TRANSIT_TO timestamp: 1798296574 congestion_level: UNKNOWN_CONGESTION_LEVEL stop_id: \"2575142\" vehicle { id: \"LE2864\" label: \"12:54am Campbelltown - Moss Vale\" license_plate: \"\" } }",
+    "id: \"20261227_015032_2\" vehicle { trip { trip_id: \"SN81.211226.97.N.2.0054\" start_time: \"00:54:00\" start_date: \"20261227\" schedule_relationship: SCHEDULED route_id: \"4T.T.SHL\" } position { latitude: -34.376175 longitude: 150.5326 bearing: 264.6 speed: 0.0 } current_stop_sequence: 10 current_status: IN_TRANSIT_TO timestamp: 1798296617 congestion_level: UNKNOWN_CONGESTION_LEVEL stop_id: \"2575142\" vehicle { id: \"LE2864\" label: \"12:54am Campbelltown - Moss Vale\" license_plate: \"\" } }"
+   ],
+   "rejected_fast": 4,
+   "reported_kmh": {
+    "distinct": 1,
+    "max": 0.0,
+    "n": 191,
+    "p10": 0.0,
+    "p50": 0.0,
+    "p90": 0.0,
+    "zero_share": 1.0
+   },
+   "samples_estimated": 225,
+   "shared_position_share": 0.0,
+   "speed_mode": "auto",
+   "static_source": "/v1/gtfs/schedule/nswtrains",
+   "track_circuit_share": 0.0,
+   "trips_all_stations": 1,
+   "vehicles_with_real_speed": 0,
+   "with_speed": 337
+  },
+  "regionbuses-centralwestandorana": {
+   "lines_seen": 0,
+   "polls_ok": 25,
+   "speed_mode": "auto",
+   "static_source": "/v1/gtfs/schedule/regionbuses/centralwestandorana",
+   "vehicles_with_real_speed": 0
+  },
+  "regionbuses-centralwestandorana2": {
+   "lines_seen": 0,
+   "polls_ok": 25,
+   "speed_mode": "auto",
+   "static_source": "/v1/gtfs/schedule/regionbuses/centralwestandorana2",
+   "vehicles_with_real_speed": 0
+  },
+  "regionbuses-farwest": {
+   "lines_seen": 0,
+   "polls_ok": 25,
+   "speed_mode": "auto",
+   "static_source": "/v1/gtfs/schedule/regionbuses/farwest",
+   "vehicles_with_real_speed": 0
+  },
+  "regionbuses-newcastlehunter": {
+   "lines_seen": 0,
+   "polls_ok": 25,
+   "speed_mode": "auto",
+   "static_source": "/v1/gtfs/schedule/regionbuses/newcastlehunter",
+   "vehicles_with_real_speed": 0
+  },
+  "regionbuses-newenglandnorthwest": {
+   "lines_seen": 0,
+   "polls_ok": 25,
+   "speed_mode": "auto",
+   "static_source": "/v1/gtfs/schedule/regionbuses/newenglandnorthwest",
+   "vehicles_with_real_speed": 0
+  },
+  "regionbuses-northcoast": {
+   "lines_seen": 0,
+   "polls_ok": 25,
+   "speed_mode": "auto",
+   "static_source": "/v1/gtfs/schedule/regionbuses/northcoast",
+   "vehicles_with_real_speed": 0
+  },
+  "regionbuses-northcoast2": {
+   "lines_seen": 0,
+   "polls_ok": 25,
+   "speed_mode": "auto",
+   "static_source": "/v1/gtfs/schedule/regionbuses/northcoast2",
+   "vehicles_with_real_speed": 0
+  },
+  "regionbuses-riverinamurray": {
+   "lines_seen": 0,
+   "polls_ok": 25,
+   "speed_mode": "auto",
+   "static_source": "/v1/gtfs/schedule/regionbuses/riverinamurray",
+   "vehicles_with_real_speed": 0
+  },
+  "regionbuses-riverinamurray2": {
+   "lines_seen": 0,
+   "polls_ok": 25,
+   "speed_mode": "auto",
+   "static_source": "/v1/gtfs/schedule/regionbuses/riverinamurray2",
+   "vehicles_with_real_speed": 0
+  },
+  "regionbuses-southeasttablelands": {
+   "lines_seen": 0,
+   "polls_ok": 25,
+   "speed_mode": "auto",
+   "static_source": "/v1/gtfs/schedule/regionbuses/southeasttablelands",
+   "vehicles_with_real_speed": 0
+  },
+  "regionbuses-southeasttablelands2": {
+   "lines_seen": 0,
+   "polls_ok": 25,
+   "speed_mode": "auto",
+   "static_source": "/v1/gtfs/schedule/regionbuses/southeasttablelands2",
+   "vehicles_with_real_speed": 0
+  },
+  "regionbuses-sydneysurrounds": {
+   "lines_seen": 0,
+   "polls_ok": 25,
+   "speed_mode": "auto",
+   "static_source": "/v1/gtfs/schedule/regionbuses/sydneysurrounds",
+   "vehicles_with_real_speed": 0
+  },
+  "sydneytrains": {
+   "direction_unknown": 4674,
+   "fixes": 32551,
+   "fixes_metronet": 384,
+   "fixes_on_line": 6104,
+   "fixes_shared_position": 1983,
+   "fixes_stale": 4578,
+   "fixes_track_circuit": 5197,
+   "lines_seen": 13,
+   "non_timetabled": 10010,
+   "non_timetabled_examples": [
+    {
+     "id": "ST416M Loc",
+     "label": "",
+     "route": "",
+     "sched": 2,
+     "start": "",
+     "trip": "NonTimetabled.U033"
+    },
+    {
+     "id": "Granville 4 Loc",
+     "label": "",
+     "route": "",
+     "sched": 2,
+     "start": "",
+     "trip": "NonTimetabled.U023"
+    },
+    {
+     "id": "AN50 Loc",
+     "label": "",
+     "route": "",
+     "sched": 2,
+     "start": "",
+     "trip": "NonTimetabled.U012"
+    },
+    {
+     "id": "Harris Park 2 Loc",
+     "label": "",
+     "route": "",
+     "sched": 2,
+     "start": "",
+     "trip": "NonTimetabled.M701"
+    },
+    {
+     "id": "GF37 Loc",
+     "label": "",
+     "route": "",
+     "sched": 2,
+     "start": "",
+     "trip": "NonTimetabled.Y848"
+    },
+    {
+     "id": "AN23 Loc",
+     "label": "",
+     "route": "",
+     "sched": 2,
+     "start": "",
+     "trip": "NonTimetabled.U006"
+    }
+   ],
+   "off_line": 353,
+   "polls_ok": 200,
+   "raw_samples": [
+    "id: \"58\" vehicle { trip { trip_id: \"729K.1671.114.130.A.8.93927287\" schedule_relationship: SCHEDULED route_id: \"APS_1a\" } position { latitude: -33.953194 longitude: 151.00731 } timestamp: 1798296597 congestion_level: UNKNOWN_CONGESTION_LEVEL stop_id: \"EastHills.RY31/26 Loc\" vehicle { id: \"2872.4448.9284.5808.2391.3319.9920.2637\" label: \"01:03 Central Station to Macarthur Station \" } occupancy_status: MANY_SEATS_AVAILABLE }",
+    "id: \"67\" vehicle { trip { trip_id: \"502P.1671.114.130.A.8.93924695\" schedule_relationship: SCHEDULED route_id: \"CMB_2b\" } position { latitude: -33.801506 longitude: 150.95619 } timestamp: 1798296598 congestion_level: UNKNOWN_CONGESTION_LEVEL stop_id: \"Lidcombe.Pendle Hill 4 Loc\" vehicle { id: \"5558.7231.7795.2145.9620.2275.7485.6137\" label: \"01:00 Leppington Station to Penrith Station \" } occupancy_status: MANY_SEATS_AVAILABLE }",
+    "id: \"73\" vehicle { trip { trip_id: \"835Z.1671.114.130.B.8.93920257\" schedule_relationship: SCHEDULED route_id: \"NTH_2a\" } position { latitude: -33.86892 longitude: 151.09067 } timestamp: 1798296592 congestion_level: UNKNOWN_CONGESTION_LEVEL stop_id: \"Strathfield.ST128 Loc\" vehicle { id: \"2317.5376.2914.4915.5091.2708.2704.5933\" label: \"01:32 Hornsby Station to Central Station \" } }"
+   ],
+   "rejected_fast": 4,
+   "samples_beacon": 26,
+   "samples_estimated": 729,
+   "shared_position_share": 0.325,
+   "skipped_duplicate_regional": 6682,
+   "skipped_gps_duplicate": 150,
+   "speed_mode": "estimated",
+   "static_source": "/v1/gtfs/schedule/sydneytrains",
+   "track_circuit_share": 0.851,
+   "trips_all_stations": 63,
+   "trips_express": 14,
+   "unmatched": 10010
+  }
+ },
+ "finished": "2026-12-26T15:40:45Z",
+ "migrations": [],
+ "minutes": 50.0,
+ "removed_lines": [],
+ "requests": 1450,
+ "samples": 5960,
+ "started": "2026-12-26T14:49:59Z",
+ "stopped": false
+}
